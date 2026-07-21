@@ -1,0 +1,9 @@
+{
+  "title": "Check-In Familial — Check-In Familial est une application (via WhatsApp) qui per",
+  "description": "Check-In Familial est une application (via WhatsApp) qui permet aux parents de savoir où se trouvent leurs enfants. Le MVP est un formulaire WhatsApp …",
+  "keywords": ["Check-In Familial"],
+  "canonicalUrl": "http://localhost:3000",
+  "ogTitle": "Check-In Familial",
+  "ogDescription": "Check-In Familial est une application (via WhatsApp) qui permet aux parents de savoir où se trouvent leurs enfants. Le MVP est un formulaire WhatsApp …",
+  "ogImage": "/generated/og-image.png"
+}
